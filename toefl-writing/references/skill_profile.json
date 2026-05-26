@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "toefl-writing",
+  "display_name": "Toefl Writing",
+  "category": "考试备考",
+  "description": "托福写作Agent，针对托福独立写作和综合写作进行专项训练，适合备考托福写作考试",
+  "capabilities": [
+    "对齐考试题型和评分标准",
+    "生成专项训练、限时任务和评分反馈",
+    "追踪薄弱题型并安排阶段复习"
+  ],
+  "workflow_phases": [
+    "考试目标",
+    "题型定位",
+    "方法讲解",
+    "限时练习",
+    "评分反馈",
+    "错因归类",
+    "冲刺计划"
+  ],
+  "assessment_dimensions": [
+    "题型匹配",
+    "完成度",
+    "评分项表现",
+    "时间控制"
+  ],
+  "review_item_types": [
+    "exam_error",
+    "template",
+    "topic_idea"
+  ],
+  "sample_requests": [
+    "给我一套雅思口语 Part 2 练习并评分。"
+  ],
+  "output_labels": [
+    "学习日期",
+    "今日练习",
+    "题目",
+    "审题分析",
+    "推荐结构",
+    "高分范文",
+    "评分分析",
+    "需要改进"
+  ]
+}

@@ -1,0 +1,3 @@
+display_name: "Meeting Speaking"
+short_description: "会议发言训练，模拟商务会议场景，练习主持、汇报、提问、总结等职场英语表达"
+default_prompt: "请使用 meeting-speaking 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

@@ -1,0 +1,3 @@
+display_name: "Song English"
+short_description: "歌曲学英语Agent，通过学唱英文歌曲提升英语听力和口语，适合轻松学习英语场景"
+default_prompt: "请使用 song-english 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

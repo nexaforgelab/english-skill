@@ -1,0 +1,3 @@
+display_name: "College English"
+short_description: "大学英语Agent，全面提升大学英语综合能力，涵盖听说读写译，适合大学英语课程学习和四六级备考"
+default_prompt: "请使用 college-english 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

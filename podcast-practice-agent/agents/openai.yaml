@@ -1,0 +1,3 @@
+display_name: "Podcast Practice Agent"
+short_description: "播客练习专家，帮助学习者通过英文播客提升听力。精选适合各水平的播客内容，设计听说读写的综合练习方案。"
+default_prompt: "请使用 podcast-practice-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

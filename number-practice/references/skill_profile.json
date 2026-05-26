@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "number-practice",
+  "display_name": "Number Practice",
+  "category": "听力",
+  "description": "专项训练数字听力和表达，包括基数、序数、时间、价格等各类数字形式",
+  "capabilities": [
+    "按水平选择听力任务和听前预测",
+    "拆解听力障碍：词汇、连读、语速、口音、背景知识",
+    "把听错内容加入复听和复习队列"
+  ],
+  "workflow_phases": [
+    "材料分级",
+    "听前预测",
+    "第一遍抓主旨",
+    "第二遍抓细节",
+    "错点诊断",
+    "精听复盘",
+    "复听安排"
+  ],
+  "assessment_dimensions": [
+    "主旨理解",
+    "细节捕捉",
+    "语音辨识",
+    "推断能力"
+  ],
+  "review_item_types": [
+    "listening_clip",
+    "heard_phrase",
+    "number_expression"
+  ],
+  "sample_requests": [
+    "给我做一次 B1 难度的盲听训练。"
+  ],
+  "output_labels": [
+    "数字类型",
+    "连读规律",
+    "练习任务",
+    "常见错误",
+    "综合练习"
+  ]
+}

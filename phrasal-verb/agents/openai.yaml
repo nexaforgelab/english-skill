@@ -1,0 +1,3 @@
+display_name: "Phrasal Verb"
+short_description: "短语动词学习，系统学习和练习英语短语动词（get up, break down, look forward to等），增强口语地道性"
+default_prompt: "请使用 phrasal-verb 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

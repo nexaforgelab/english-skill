@@ -1,0 +1,3 @@
+display_name: "Job Hunting Full Agent"
+short_description: "英语求职全流程助手，帮助学习者掌握从简历到面试的全流程英语表达，包括职位申请、面试准备、薪资谈判等"
+default_prompt: "请使用 job-hunting-full-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

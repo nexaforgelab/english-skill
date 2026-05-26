@@ -1,0 +1,3 @@
+display_name: "Stress Rhythm"
+short_description: "训练英语重音节奏感，掌握单词重音和句子节奏规律，提升语音地道性"
+default_prompt: "请使用 stress-rhythm 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

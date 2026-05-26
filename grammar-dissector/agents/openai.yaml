@@ -1,0 +1,3 @@
+display_name: "Grammar Dissector"
+short_description: "语法解剖Agent，深入分析英语语法规则，通过实例演练帮助用户掌握复杂句型结构，适合系统学习语法"
+default_prompt: "请使用 grammar-dissector 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

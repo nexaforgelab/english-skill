@@ -1,0 +1,3 @@
+display_name: "Vocabulary Retention"
+short_description: "运用科学记忆法巩固词汇，通过多种记忆技巧和复习策略提升记忆效果"
+default_prompt: "请使用 vocabulary-retention 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

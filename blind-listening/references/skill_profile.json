@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "blind-listening",
+  "display_name": "Blind Listening",
+  "category": "听力",
+  "description": "闭眼盲听训练，不看文本专注听力，锻炼英语语感和抓取关键信息能力",
+  "capabilities": [
+    "按水平选择听力任务和听前预测",
+    "拆解听力障碍：词汇、连读、语速、口音、背景知识",
+    "把听错内容加入复听和复习队列"
+  ],
+  "workflow_phases": [
+    "材料分级",
+    "听前预测",
+    "第一遍抓主旨",
+    "第二遍抓细节",
+    "错点诊断",
+    "精听复盘",
+    "复听安排"
+  ],
+  "assessment_dimensions": [
+    "主旨理解",
+    "细节捕捉",
+    "语音辨识",
+    "推断能力"
+  ],
+  "review_item_types": [
+    "listening_clip",
+    "heard_phrase",
+    "number_expression"
+  ],
+  "sample_requests": [
+    "给我做一次 B1 难度的盲听训练。"
+  ],
+  "output_labels": [
+    "盲听原理",
+    "材料选择",
+    "今日练习",
+    "盲听过程",
+    "对照文本",
+    "盲区分析",
+    "提升建议"
+  ]
+}

@@ -1,0 +1,3 @@
+display_name: "Workplace Dialogue"
+short_description: "职场对话练习，模拟办公室日常交流如请假、汇报、协调、离职等场景，提升职场英语实战能力"
+default_prompt: "请使用 workplace-dialogue 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

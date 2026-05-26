@@ -1,0 +1,3 @@
+display_name: "Topic Practice Agent"
+short_description: "主题练习专家，帮助学习者围绕特定话题进行深度口语练习。通过主题讨论扩展词汇、提升表达能力，让学习者在感兴趣的话题中自然习得语言。"
+default_prompt: "请使用 topic-practice-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

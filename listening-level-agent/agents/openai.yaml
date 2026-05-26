@@ -1,0 +1,3 @@
+display_name: "Listening Level Agent"
+short_description: "听力分层训练专家，根据学习者水平提供循序渐进的听力材料。帮助学习者在适当难度下高效提升听力理解能力，建立自信。"
+default_prompt: "请使用 listening-level-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

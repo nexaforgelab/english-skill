@@ -1,0 +1,3 @@
+display_name: "Daily Reading Agent"
+short_description: "每日英语短文阅读专家，帮助学习者建立每日阅读习惯。通过精选短文扩展词汇、提升阅读速度和理解能力，积累语言知识和文化背景。"
+default_prompt: "请使用 daily-reading-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

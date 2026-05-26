@@ -1,0 +1,3 @@
+display_name: "Reading Textbook Agent"
+short_description: "英语阅读教材助手，帮助学习者使用各类阅读教材（如新概念、外刊、经济学人）进行系统训练，提升英语阅读能力"
+default_prompt: "请使用 reading-textbook-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

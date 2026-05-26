@@ -1,0 +1,3 @@
+display_name: "Role Play"
+short_description: "角色扮演练习，模拟真实场景对话如餐厅点餐、机场值机、医院看病等，提升实际交流能力"
+default_prompt: "请使用 role-play 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

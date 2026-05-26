@@ -1,0 +1,3 @@
+display_name: "News Interpret"
+short_description: "新闻解读Agent，通过分析国际新闻学习英语表达和时事知识，适合提升英语综合能力和拓宽视野"
+default_prompt: "请使用 news-interpret 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

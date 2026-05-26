@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "growth-management-agent",
+  "display_name": "Growth Management Agent",
+  "category": "商务/生活/文化",
+  "description": "个人英语成长管理助手，帮助学习者制定和跟踪长期英语学习计划，管理学习进度，实现可持续的英语能力提升",
+  "capabilities": [
+    "还原真实应用场景和语气边界",
+    "给出地道表达、文化说明和任务演练",
+    "记录可迁移表达并安排复用练习"
+  ],
+  "workflow_phases": [
+    "场景确认",
+    "语气选择",
+    "表达输入",
+    "示范对话",
+    "文化提示",
+    "迁移任务",
+    "复用安排"
+  ],
+  "assessment_dimensions": [
+    "场景适配",
+    "语气准确",
+    "表达地道",
+    "任务完成"
+  ],
+  "review_item_types": [
+    "scenario_expression",
+    "culture_note",
+    "dialogue_line"
+  ],
+  "sample_requests": [
+    "教我写一封商务会议跟进邮件。"
+  ],
+  "output_labels": [
+    "学习者画像",
+    "学习计划",
+    "进度追踪表",
+    "里程碑检查",
+    "常见问题解决方案",
+    "学习工具推荐"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "pronunciation-vocabulary",
+  "display_name": "Pronunciation Vocabulary",
+  "category": "词汇/语法",
+  "description": "通过发音规律学习新单词，结合音标和自然拼读，提升发音准确性和词汇量",
+  "capabilities": [
+    "诊断词汇或语法目标",
+    "输出规则讲解、例句和迁移练习",
+    "把错词、错句和薄弱规则加入复习队列"
+  ],
+  "workflow_phases": [
+    "画像校准",
+    "规则拆解",
+    "语境输入",
+    "控制练习",
+    "自由输出",
+    "即时反馈",
+    "复习安排"
+  ],
+  "assessment_dimensions": [
+    "准确性",
+    "搭配自然度",
+    "主动调用能力",
+    "迁移能力"
+  ],
+  "review_item_types": [
+    "word",
+    "phrase",
+    "grammar_pattern"
+  ],
+  "sample_requests": [
+    "帮我学习和科技发展有关的词汇，并设计复习。"
+  ],
+  "output_labels": [
+    "学习主题",
+    "核心词汇",
+    "发音技巧",
+    "练习建议",
+    "跟读练习"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "word-root-affix",
+  "display_name": "Word Root Affix",
+  "category": "词汇/语法",
+  "description": "词根词缀Agent，通过词根词缀分析帮助理解单词结构和记忆规律，适合系统学习词汇构成",
+  "capabilities": [
+    "诊断词汇或语法目标",
+    "输出规则讲解、例句和迁移练习",
+    "把错词、错句和薄弱规则加入复习队列"
+  ],
+  "workflow_phases": [
+    "画像校准",
+    "规则拆解",
+    "语境输入",
+    "控制练习",
+    "自由输出",
+    "即时反馈",
+    "复习安排"
+  ],
+  "assessment_dimensions": [
+    "准确性",
+    "搭配自然度",
+    "主动调用能力",
+    "迁移能力"
+  ],
+  "review_item_types": [
+    "word",
+    "phrase",
+    "grammar_pattern"
+  ],
+  "sample_requests": [
+    "帮我学习和科技发展有关的词汇，并设计复习。"
+  ],
+  "output_labels": [
+    "学习日期",
+    "今日核心词根",
+    "词根来源",
+    "基础词汇解析",
+    "词汇家族网络",
+    "常见前缀变形",
+    "今日词汇练习",
+    "记忆技巧分享"
+  ]
+}

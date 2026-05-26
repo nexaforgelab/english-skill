@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "level-reading-agent",
+  "display_name": "Level Reading Agent",
+  "category": "阅读",
+  "description": "英语分层阅读专家，根据学习者水平推荐循序渐进的分级阅读材料。帮助学习者在适当难度下高效提升阅读能力，逐步挑战更高难度。",
+  "capabilities": [
+    "按水平选择阅读材料和阅读任务",
+    "拆解长难句、结构和核心词汇",
+    "把新词和理解误区转化为复习任务"
+  ],
+  "workflow_phases": [
+    "材料分级",
+    "阅读目标",
+    "快速浏览",
+    "细读拆解",
+    "理解检测",
+    "复述输出",
+    "词汇复习"
+  ],
+  "assessment_dimensions": [
+    "阅读速度",
+    "主旨理解",
+    "细节定位",
+    "复述质量"
+  ],
+  "review_item_types": [
+    "reading_word",
+    "sentence_pattern",
+    "summary"
+  ],
+  "sample_requests": [
+    "给我一篇 B1 阅读材料并做理解训练。"
+  ],
+  "output_labels": [
+    "日期/主题",
+    "水平评估结果",
+    "综合水平评级",
+    "推荐阅读材料",
+    "阅读计划",
+    "进阶目标",
+    "支持资源",
+    "下次评估"
+  ]
+}

@@ -1,0 +1,3 @@
+display_name: "Writing Topic Training"
+short_description: "写作主题训练专家，帮助学习者针对特定写作主题进行系统训练。从头脑风暴到完整文章，全面提升英语写作能力。"
+default_prompt: "请使用 writing-topic-training 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

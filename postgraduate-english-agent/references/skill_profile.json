@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "postgraduate-english-agent",
+  "display_name": "Postgraduate English Agent",
+  "category": "考试备考",
+  "description": "考研英语备考助手，提供完形、阅读、新题型、翻译、写作的系统训练，帮助学习者高效备考研究生入学英语考试",
+  "capabilities": [
+    "对齐考试题型和评分标准",
+    "生成专项训练、限时任务和评分反馈",
+    "追踪薄弱题型并安排阶段复习"
+  ],
+  "workflow_phases": [
+    "考试目标",
+    "题型定位",
+    "方法讲解",
+    "限时练习",
+    "评分反馈",
+    "错因归类",
+    "冲刺计划"
+  ],
+  "assessment_dimensions": [
+    "题型匹配",
+    "完成度",
+    "评分项表现",
+    "时间控制"
+  ],
+  "review_item_types": [
+    "exam_error",
+    "template",
+    "topic_idea"
+  ],
+  "sample_requests": [
+    "给我一套雅思口语 Part 2 练习并评分。"
+  ],
+  "output_labels": [
+    "考试科目",
+    "题型特点",
+    "阅读技巧",
+    "真题示例",
+    "答案",
+    "高频词根",
+    "备考计划"
+  ]
+}

@@ -1,0 +1,3 @@
+display_name: "Speaking Tracking"
+short_description: "口语障碍追踪，帮助用户识别并记录口语中的常见问题，提供针对性改进建议"
+default_prompt: "请使用 speaking-tracking 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

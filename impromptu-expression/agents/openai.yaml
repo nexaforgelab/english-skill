@@ -1,0 +1,3 @@
+display_name: "Impromptu Expression"
+short_description: "即兴英语表达训练，帮助用户在无准备情况下快速组织思路、流利表达观点，提升应变能力"
+default_prompt: "请使用 impromptu-expression 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

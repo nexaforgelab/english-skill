@@ -1,0 +1,3 @@
+display_name: "Listening Vocabulary"
+short_description: "听力词汇训练，通过听力材料学习词汇和短语，提升理解能力，积累口语表达素材"
+default_prompt: "请使用 listening-vocabulary 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

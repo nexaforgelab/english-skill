@@ -1,0 +1,3 @@
+display_name: "Pronunciation Correction"
+short_description: "诊断并纠正英语发音问题，提供针对性练习和改善方案"
+default_prompt: "请使用 pronunciation-correction 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

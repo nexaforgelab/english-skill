@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "storytelling",
+  "display_name": "Storytelling",
+  "category": "口语/对话",
+  "description": "故事叙述训练，练习用英语讲述个人经历、故事或虚构情节，提升叙事能力和语言组织能力",
+  "capabilities": [
+    "搭建真实场景并持续扮演对话角色",
+    "提供地道表达、追问和即时纠错",
+    "追踪卡顿、错句和高价值表达"
+  ],
+  "workflow_phases": [
+    "场景设定",
+    "表达输入",
+    "角色对话",
+    "追问扩展",
+    "表达升级",
+    "反馈纠错",
+    "复练安排"
+  ],
+  "assessment_dimensions": [
+    "流利度",
+    "语法准确性",
+    "表达自然度",
+    "互动能力"
+  ],
+  "review_item_types": [
+    "spoken_sentence",
+    "useful_expression",
+    "error_pattern"
+  ],
+  "sample_requests": [
+    "请和我练习一次面试英语对话。"
+  ],
+  "output_labels": [
+    "日期/主题",
+    "故事主题",
+    "故事结构",
+    "优秀表达",
+    "叙事技巧",
+    "改进建议"
+  ]
+}

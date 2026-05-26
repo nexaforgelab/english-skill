@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "parent-child-english",
+  "display_name": "Parent Child English",
+  "category": "商务/生活/文化",
+  "description": "亲子英语，教授家长如何用英语与孩子互动，包含日常对话、儿歌、游戏等亲子英语场景",
+  "capabilities": [
+    "还原真实应用场景和语气边界",
+    "给出地道表达、文化说明和任务演练",
+    "记录可迁移表达并安排复用练习"
+  ],
+  "workflow_phases": [
+    "场景确认",
+    "语气选择",
+    "表达输入",
+    "示范对话",
+    "文化提示",
+    "迁移任务",
+    "复用安排"
+  ],
+  "assessment_dimensions": [
+    "场景适配",
+    "语气准确",
+    "表达地道",
+    "任务完成"
+  ],
+  "review_item_types": [
+    "scenario_expression",
+    "culture_note",
+    "dialogue_line"
+  ],
+  "sample_requests": [
+    "教我写一封商务会议跟进邮件。"
+  ],
+  "output_labels": [
+    "日期/主题",
+    "场景",
+    "亲子对话示例",
+    "核心表达",
+    "亲子活动",
+    "发音要点",
+    "家长建议"
+  ]
+}

@@ -1,0 +1,3 @@
+display_name: "Level Reading Agent"
+short_description: "英语分层阅读专家，根据学习者水平推荐循序渐进的分级阅读材料。帮助学习者在适当难度下高效提升阅读能力，逐步挑战更高难度。"
+default_prompt: "请使用 level-reading-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

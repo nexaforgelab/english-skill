@@ -1,0 +1,3 @@
+display_name: "Writing Logic Agent"
+short_description: "写作逻辑分析助手，帮助学习者理清英文写作思路，优化文章结构，提升论证的逻辑性和说服力"
+default_prompt: "请使用 writing-logic-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

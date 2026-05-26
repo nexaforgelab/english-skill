@@ -1,0 +1,3 @@
+display_name: "Cultural Difference"
+short_description: "文化差异Agent，深度解析中西方文化差异，帮助理解英语表达背后的文化内涵，适合跨文化交际学习"
+default_prompt: "请使用 cultural-difference 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

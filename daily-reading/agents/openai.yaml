@@ -1,0 +1,3 @@
+display_name: "Daily Reading"
+short_description: "每日晨读，提供精选英文文章进行朗读练习，包含词汇、语法、发音和文化背景知识的讲解"
+default_prompt: "请使用 daily-reading 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

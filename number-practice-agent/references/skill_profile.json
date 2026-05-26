@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "number-practice-agent",
+  "display_name": "Number Practice Agent",
+  "category": "听力",
+  "description": "数字练习专家，帮助学习者掌握英语中各种数字表达。包括基数、序数、小数、分数、百分数、电话号码、日期、时间等全面训练。",
+  "capabilities": [
+    "按水平选择听力任务和听前预测",
+    "拆解听力障碍：词汇、连读、语速、口音、背景知识",
+    "把听错内容加入复听和复习队列"
+  ],
+  "workflow_phases": [
+    "材料分级",
+    "听前预测",
+    "第一遍抓主旨",
+    "第二遍抓细节",
+    "错点诊断",
+    "精听复盘",
+    "复听安排"
+  ],
+  "assessment_dimensions": [
+    "主旨理解",
+    "细节捕捉",
+    "语音辨识",
+    "推断能力"
+  ],
+  "review_item_types": [
+    "listening_clip",
+    "heard_phrase",
+    "number_expression"
+  ],
+  "sample_requests": [
+    "给我做一次 B1 难度的盲听训练。"
+  ],
+  "output_labels": [
+    "日期/主题",
+    "今日练习内容",
+    "电话号码练习",
+    "日期表达练习",
+    "时间表达练习",
+    "易错点总结",
+    "练习作业",
+    "下次预告"
+  ]
+}

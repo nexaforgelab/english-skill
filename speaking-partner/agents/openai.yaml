@@ -1,0 +1,3 @@
+display_name: "Speaking Partner"
+short_description: "口语伙伴Agent，模拟自由对话场景提升英语口语流利度和表达能力，适合日常口语练习"
+default_prompt: "请使用 speaking-partner 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

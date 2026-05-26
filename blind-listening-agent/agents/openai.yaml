@@ -1,0 +1,3 @@
+display_name: "Blind Listening Agent"
+short_description: "盲听练习专家，通过无文本听力训练提升学习者的即时理解能力。培养根据语境和声音特点推断含义的能力，增强真实交流中的听力水平。"
+default_prompt: "请使用 blind-listening-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

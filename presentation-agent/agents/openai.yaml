@@ -1,0 +1,3 @@
+display_name: "Presentation Agent"
+short_description: "英语演讲助手，帮助学习者准备和练习各类英语演讲，包括开场白、结构组织、过渡语、结束语等技巧"
+default_prompt: "请使用 presentation-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

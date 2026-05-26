@@ -1,0 +1,3 @@
+display_name: "Topic Practice"
+short_description: "围绕特定主题进行综合语言练习，包括词汇、口语、听力和阅读全方位训练"
+default_prompt: "请使用 topic-practice 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

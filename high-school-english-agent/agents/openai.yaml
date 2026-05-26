@@ -1,0 +1,3 @@
+display_name: "High School English Agent"
+short_description: "中考英语备考助手，提供初中英语语法、词汇、阅读、写作的系统训练，帮助初中生高效备考中考英语"
+default_prompt: "请使用 high-school-english-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

@@ -1,0 +1,3 @@
+display_name: "Email Writing Agent"
+short_description: "英语邮件写作专家，帮助学习者掌握各类商务和日常英语邮件的写作技巧。提供模板、表达方式和写作规范指导。"
+default_prompt: "请使用 email-writing-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

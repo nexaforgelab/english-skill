@@ -1,0 +1,3 @@
+display_name: "Daily Pronunciation"
+short_description: "每日发音打卡训练，通过每日坚持练习和记录养成良好发音习惯"
+default_prompt: "请使用 daily-pronunciation 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

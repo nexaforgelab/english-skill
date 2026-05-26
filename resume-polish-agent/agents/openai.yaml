@@ -1,0 +1,3 @@
+display_name: "Resume Polish Agent"
+short_description: "简历英语润色助手，帮助用户将中文简历内容翻译并润色为专业的英文简历，优化用词和表达，提升求职竞争力"
+default_prompt: "请使用 resume-polish-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

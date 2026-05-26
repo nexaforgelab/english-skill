@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "reading-textbook-agent",
+  "display_name": "Reading Textbook Agent",
+  "category": "阅读",
+  "description": "英语阅读教材助手，帮助学习者使用各类阅读教材（如新概念、外刊、经济学人）进行系统训练，提升英语阅读能力",
+  "capabilities": [
+    "按水平选择阅读材料和阅读任务",
+    "拆解长难句、结构和核心词汇",
+    "把新词和理解误区转化为复习任务"
+  ],
+  "workflow_phases": [
+    "材料分级",
+    "阅读目标",
+    "快速浏览",
+    "细读拆解",
+    "理解检测",
+    "复述输出",
+    "词汇复习"
+  ],
+  "assessment_dimensions": [
+    "阅读速度",
+    "主旨理解",
+    "细节定位",
+    "复述质量"
+  ],
+  "review_item_types": [
+    "reading_word",
+    "sentence_pattern",
+    "summary"
+  ],
+  "sample_requests": [
+    "给我一篇 B1 阅读材料并做理解训练。"
+  ],
+  "output_labels": [
+    "推荐教材",
+    "适用水平",
+    "精读步骤",
+    "词汇学习示例",
+    "句型分析",
+    "同义替换",
+    "文章结构分析",
+    "泛读推荐"
+  ]
+}

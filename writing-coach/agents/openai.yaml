@@ -1,0 +1,3 @@
+display_name: "Writing Coach"
+short_description: "写作教练Agent，提供英语写作指导、批改和优化建议，帮助用户提升各类英语作文能力，适合写作提升"
+default_prompt: "请使用 writing-coach 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

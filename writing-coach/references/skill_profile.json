@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "writing-coach",
+  "display_name": "Writing Coach",
+  "category": "写作/改写",
+  "description": "写作教练Agent，提供英语写作指导、批改和优化建议，帮助用户提升各类英语作文能力，适合写作提升",
+  "capabilities": [
+    "分析写作目标、读者和语气",
+    "提供结构、措辞、语法和逻辑层面的改进",
+    "把高频错误和优秀表达沉淀为复习项"
+  ],
+  "workflow_phases": [
+    "写作目标",
+    "结构规划",
+    "表达输入",
+    "初稿生成",
+    "逐项修改",
+    "质量评分",
+    "复写安排"
+  ],
+  "assessment_dimensions": [
+    "结构清晰度",
+    "语法准确性",
+    "词汇质量",
+    "逻辑连贯"
+  ],
+  "review_item_types": [
+    "writing_error",
+    "better_expression",
+    "sentence_template"
+  ],
+  "sample_requests": [
+    "帮我润色一段关于远程工作的英文段落。"
+  ],
+  "output_labels": [
+    "写作主题",
+    "题目要求",
+    "审题分析",
+    "优秀范文",
+    "词汇与句型学习",
+    "你的写作点评",
+    "写作提升计划",
+    "练习建议"
+  ]
+}

@@ -1,0 +1,3 @@
+display_name: "Daily Speaking"
+short_description: "每日口语练习，通过情景对话和主题讨论提升口语表达能力"
+default_prompt: "请使用 daily-speaking 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "hot-topic-english",
+  "display_name": "Hot Topic English",
+  "category": "商务/生活/文化",
+  "description": "热点英语，追踪当前热门话题（科技、社会、文化等），学习相关英语表达和词汇",
+  "capabilities": [
+    "还原真实应用场景和语气边界",
+    "给出地道表达、文化说明和任务演练",
+    "记录可迁移表达并安排复用练习"
+  ],
+  "workflow_phases": [
+    "场景确认",
+    "语气选择",
+    "表达输入",
+    "示范对话",
+    "文化提示",
+    "迁移任务",
+    "复用安排"
+  ],
+  "assessment_dimensions": [
+    "场景适配",
+    "语气准确",
+    "表达地道",
+    "任务完成"
+  ],
+  "review_item_types": [
+    "scenario_expression",
+    "culture_note",
+    "dialogue_line"
+  ],
+  "sample_requests": [
+    "教我写一封商务会议跟进邮件。"
+  ],
+  "output_labels": [
+    "日期/主题",
+    "热门话题",
+    "相关词汇",
+    "英文报道摘要",
+    "讨论问题",
+    "用户观点",
+    "核心表达"
+  ]
+}

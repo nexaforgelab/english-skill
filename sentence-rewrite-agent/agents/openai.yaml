@@ -1,0 +1,3 @@
+display_name: "Sentence Rewrite Agent"
+short_description: "句子改写专家，帮助学习者掌握用不同方式表达相同意思的技巧。提升语言多样性和表达的灵活性，增强写作和口语表达能力。"
+default_prompt: "请使用 sentence-rewrite-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

@@ -1,0 +1,3 @@
+display_name: "Blind Listening"
+short_description: "闭眼盲听训练，不看文本专注听力，锻炼英语语感和抓取关键信息能力"
+default_prompt: "请使用 blind-listening 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

@@ -1,0 +1,3 @@
+display_name: "Storytelling"
+short_description: "故事叙述训练，练习用英语讲述个人经历、故事或虚构情节，提升叙事能力和语言组织能力"
+default_prompt: "请使用 storytelling 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

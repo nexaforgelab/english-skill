@@ -1,0 +1,3 @@
+display_name: "Vocabulary Review"
+short_description: "督促学习者复习已学词汇，通过间隔重复和测试巩固记忆"
+default_prompt: "请使用 vocabulary-review 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

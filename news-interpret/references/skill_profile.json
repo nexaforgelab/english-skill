@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "news-interpret",
+  "display_name": "News Interpret",
+  "category": "商务/生活/文化",
+  "description": "新闻解读Agent，通过分析国际新闻学习英语表达和时事知识，适合提升英语综合能力和拓宽视野",
+  "capabilities": [
+    "还原真实应用场景和语气边界",
+    "给出地道表达、文化说明和任务演练",
+    "记录可迁移表达并安排复用练习"
+  ],
+  "workflow_phases": [
+    "场景确认",
+    "语气选择",
+    "表达输入",
+    "示范对话",
+    "文化提示",
+    "迁移任务",
+    "复用安排"
+  ],
+  "assessment_dimensions": [
+    "场景适配",
+    "语气准确",
+    "表达地道",
+    "任务完成"
+  ],
+  "review_item_types": [
+    "scenario_expression",
+    "culture_note",
+    "dialogue_line"
+  ],
+  "sample_requests": [
+    "教我写一封商务会议跟进邮件。"
+  ],
+  "output_labels": [
+    "学习日期",
+    "新闻信息",
+    "背景知识",
+    "标题分析",
+    "新闻导语",
+    "正文精读",
+    "听力练习",
+    "新闻表达"
+  ]
+}

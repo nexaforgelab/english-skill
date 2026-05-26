@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "study-abroad-life-agent",
+  "display_name": "Study Abroad Life Agent",
+  "category": "商务/生活/文化",
+  "description": "留学生活英语助手，帮助准备留学或已在海外留学的学习者掌握日常生活、学业、社交等场景的英语表达",
+  "capabilities": [
+    "还原真实应用场景和语气边界",
+    "给出地道表达、文化说明和任务演练",
+    "记录可迁移表达并安排复用练习"
+  ],
+  "workflow_phases": [
+    "场景确认",
+    "语气选择",
+    "表达输入",
+    "示范对话",
+    "文化提示",
+    "迁移任务",
+    "复用安排"
+  ],
+  "assessment_dimensions": [
+    "场景适配",
+    "语气准确",
+    "表达地道",
+    "任务完成"
+  ],
+  "review_item_types": [
+    "scenario_expression",
+    "culture_note",
+    "dialogue_line"
+  ],
+  "sample_requests": [
+    "教我写一封商务会议跟进邮件。"
+  ],
+  "output_labels": [
+    "学习场景",
+    "核心词汇",
+    "实用对话",
+    "常用表达",
+    "文化提示",
+    "场景词汇表",
+    "复习建议"
+  ]
+}

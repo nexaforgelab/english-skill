@@ -1,0 +1,3 @@
+display_name: "Word Root Affix"
+short_description: "词根词缀Agent，通过词根词缀分析帮助理解单词结构和记忆规律，适合系统学习词汇构成"
+default_prompt: "请使用 word-root-affix 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

@@ -1,0 +1,3 @@
+display_name: "Toefl Speaking Agent"
+short_description: "托福口语备考助手，提供独立任务和综合任务的模拟训练和反馈，帮助学习者系统备考托福口语"
+default_prompt: "请使用 toefl-speaking-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

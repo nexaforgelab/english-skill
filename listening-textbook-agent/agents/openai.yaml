@@ -1,0 +1,3 @@
+display_name: "Listening Textbook Agent"
+short_description: "英语听力教材助手，帮助学习者使用各类听力教材（如新概念、BBC、VOA）进行系统训练，提升英语听力水平"
+default_prompt: "请使用 listening-textbook-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

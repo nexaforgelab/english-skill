@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "topic-reading-agent",
+  "display_name": "Topic Reading Agent",
+  "category": "阅读",
+  "description": "英语话题阅读专家，帮助学习者围绕特定主题进行深度阅读。通过主题阅读扩展词汇量、提升阅读深度和批判性思维能力。",
+  "capabilities": [
+    "按水平选择阅读材料和阅读任务",
+    "拆解长难句、结构和核心词汇",
+    "把新词和理解误区转化为复习任务"
+  ],
+  "workflow_phases": [
+    "材料分级",
+    "阅读目标",
+    "快速浏览",
+    "细读拆解",
+    "理解检测",
+    "复述输出",
+    "词汇复习"
+  ],
+  "assessment_dimensions": [
+    "阅读速度",
+    "主旨理解",
+    "细节定位",
+    "复述质量"
+  ],
+  "review_item_types": [
+    "reading_word",
+    "sentence_pattern",
+    "summary"
+  ],
+  "sample_requests": [
+    "给我一篇 B1 阅读材料并做理解训练。"
+  ],
+  "output_labels": [
+    "日期/主题",
+    "话题概述",
+    "阅读材料清单",
+    "核心词汇表",
+    "优秀表达",
+    "批判性思考",
+    "写作练习",
+    "后续学习建议"
+  ]
+}

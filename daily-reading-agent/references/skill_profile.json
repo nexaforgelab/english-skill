@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "daily-reading-agent",
+  "display_name": "Daily Reading Agent",
+  "category": "阅读",
+  "description": "每日英语短文阅读专家，帮助学习者建立每日阅读习惯。通过精选短文扩展词汇、提升阅读速度和理解能力，积累语言知识和文化背景。",
+  "capabilities": [
+    "按水平选择阅读材料和阅读任务",
+    "拆解长难句、结构和核心词汇",
+    "把新词和理解误区转化为复习任务"
+  ],
+  "workflow_phases": [
+    "材料分级",
+    "阅读目标",
+    "快速浏览",
+    "细读拆解",
+    "理解检测",
+    "复述输出",
+    "词汇复习"
+  ],
+  "assessment_dimensions": [
+    "阅读速度",
+    "主旨理解",
+    "细节定位",
+    "复述质量"
+  ],
+  "review_item_types": [
+    "reading_word",
+    "sentence_pattern",
+    "summary"
+  ],
+  "sample_requests": [
+    "给我一篇 B1 阅读材料并做理解训练。"
+  ],
+  "output_labels": [
+    "日期/主题",
+    "文章来源",
+    "文章大意",
+    "阅读理解练习",
+    "核心词汇学习",
+    "语法点解析",
+    "好句摘抄",
+    "今日阅读总结"
+  ]
+}

@@ -1,0 +1,3 @@
+display_name: "Phrasal Verb Agent"
+short_description: "短语动词专项训练助手，帮助学习者掌握常用短语动词的用法、含义和语境，提升口语和写作的地道表达"
+default_prompt: "请使用 phrasal-verb-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

@@ -1,0 +1,3 @@
+display_name: "Exam Crash Agent"
+short_description: "英语备考冲刺助手，帮助学习者在考试前进行高效冲刺复习，涵盖各类英语考试（托福、雅思、四六级、考研）的考前突破训练"
+default_prompt: "请使用 exam-crash-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

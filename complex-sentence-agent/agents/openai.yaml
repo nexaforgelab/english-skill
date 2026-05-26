@@ -1,0 +1,3 @@
+display_name: "Complex Sentence Agent"
+short_description: "长难句解析专家，帮助学习者攻克英语复杂句式。通过结构分析、成分拆解和实例练习，提升对复杂英语句子的理解和分析能力。"
+default_prompt: "请使用 complex-sentence-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

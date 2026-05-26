@@ -1,0 +1,3 @@
+display_name: "Number Practice Agent"
+short_description: "数字练习专家，帮助学习者掌握英语中各种数字表达。包括基数、序数、小数、分数、百分数、电话号码、日期、时间等全面训练。"
+default_prompt: "请使用 number-practice-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

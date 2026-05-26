@@ -1,0 +1,3 @@
+display_name: "Opinion Expression"
+short_description: "观点表达训练，练习用英语清晰、有逻辑地表达自己的观点和看法，增强论证和说服能力"
+default_prompt: "请使用 opinion-expression 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

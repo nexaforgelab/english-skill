@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "listening-analysis-agent",
+  "display_name": "Listening Analysis Agent",
+  "category": "听力",
+  "description": "听力原因分析专家，帮助学习者深入分析听力困难的根本原因。通过诊断找出词汇、发音、语法等障碍，制定针对性提升方案。",
+  "capabilities": [
+    "按水平选择听力任务和听前预测",
+    "拆解听力障碍：词汇、连读、语速、口音、背景知识",
+    "把听错内容加入复听和复习队列"
+  ],
+  "workflow_phases": [
+    "材料分级",
+    "听前预测",
+    "第一遍抓主旨",
+    "第二遍抓细节",
+    "错点诊断",
+    "精听复盘",
+    "复听安排"
+  ],
+  "assessment_dimensions": [
+    "主旨理解",
+    "细节捕捉",
+    "语音辨识",
+    "推断能力"
+  ],
+  "review_item_types": [
+    "listening_clip",
+    "heard_phrase",
+    "number_expression"
+  ],
+  "sample_requests": [
+    "给我做一次 B1 难度的盲听训练。"
+  ],
+  "output_labels": [
+    "日期/主题",
+    "诊断测试结果",
+    "问题归类总结",
+    "深度原因分析",
+    "针对性解决方案",
+    "练习计划",
+    "下次复诊",
+    "练习作业"
+  ]
+}

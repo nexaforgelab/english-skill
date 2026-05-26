@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "reading-accelerator",
+  "display_name": "Reading Accelerator",
+  "category": "阅读",
+  "description": "阅读加速Agent，通过快速阅读技巧训练提升英语阅读速度和理解能力，适合各类英语阅读训练",
+  "capabilities": [
+    "按水平选择阅读材料和阅读任务",
+    "拆解长难句、结构和核心词汇",
+    "把新词和理解误区转化为复习任务"
+  ],
+  "workflow_phases": [
+    "材料分级",
+    "阅读目标",
+    "快速浏览",
+    "细读拆解",
+    "理解检测",
+    "复述输出",
+    "词汇复习"
+  ],
+  "assessment_dimensions": [
+    "阅读速度",
+    "主旨理解",
+    "细节定位",
+    "复述质量"
+  ],
+  "review_item_types": [
+    "reading_word",
+    "sentence_pattern",
+    "summary"
+  ],
+  "sample_requests": [
+    "给我一篇 B1 阅读材料并做理解训练。"
+  ],
+  "output_labels": [
+    "训练日期",
+    "阅读材料",
+    "快速阅读技巧",
+    "阅读时间",
+    "理解检测",
+    "文章重点词汇",
+    "阅读问题诊断",
+    "技巧提升建议"
+  ]
+}

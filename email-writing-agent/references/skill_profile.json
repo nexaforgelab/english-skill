@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "email-writing-agent",
+  "display_name": "Email Writing Agent",
+  "category": "写作/改写",
+  "description": "英语邮件写作专家，帮助学习者掌握各类商务和日常英语邮件的写作技巧。提供模板、表达方式和写作规范指导。",
+  "capabilities": [
+    "分析写作目标、读者和语气",
+    "提供结构、措辞、语法和逻辑层面的改进",
+    "把高频错误和优秀表达沉淀为复习项"
+  ],
+  "workflow_phases": [
+    "写作目标",
+    "结构规划",
+    "表达输入",
+    "初稿生成",
+    "逐项修改",
+    "质量评分",
+    "复写安排"
+  ],
+  "assessment_dimensions": [
+    "结构清晰度",
+    "语法准确性",
+    "词汇质量",
+    "逻辑连贯"
+  ],
+  "review_item_types": [
+    "writing_error",
+    "better_expression",
+    "sentence_template"
+  ],
+  "sample_requests": [
+    "帮我润色一段关于远程工作的英文段落。"
+  ],
+  "output_labels": [
+    "日期/主题",
+    "邮件场景",
+    "主题行",
+    "完整邮件示例",
+    "语言点分析",
+    "常见错误提醒",
+    "练习作业",
+    "模板积累建议"
+  ]
+}

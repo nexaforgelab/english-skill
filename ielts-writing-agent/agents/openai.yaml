@@ -1,0 +1,3 @@
+display_name: "Ielts Writing Agent"
+short_description: "雅思写作备考助手，提供Task 1和Task 2的写作技巧、范文分析和练习反馈，帮助学习者提升雅思写作成绩"
+default_prompt: "请使用 ielts-writing-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

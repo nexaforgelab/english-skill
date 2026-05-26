@@ -1,0 +1,3 @@
+display_name: "Pronunciation Vocabulary"
+short_description: "通过发音规律学习新单词，结合音标和自然拼读，提升发音准确性和词汇量"
+default_prompt: "请使用 pronunciation-vocabulary 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

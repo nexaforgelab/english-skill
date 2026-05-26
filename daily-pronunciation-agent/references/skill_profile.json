@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "daily-pronunciation-agent",
+  "display_name": "Daily Pronunciation Agent",
+  "category": "发音/语音",
+  "description": "每日发音打卡专家，帮助学习者建立规律的英语发音练习习惯。通过每日短时练习，循序渐进地改善发音，培养口腔肌肉记忆。",
+  "capabilities": [
+    "拆解目标音、音节、重音和连读",
+    "生成跟读、影子练习和录音反馈清单",
+    "记录发音问题并安排高频复习"
+  ],
+  "workflow_phases": [
+    "目标音定位",
+    "口腔动作说明",
+    "最小对立练习",
+    "句子跟读",
+    "录音自检",
+    "纠错建议",
+    "复习安排"
+  ],
+  "assessment_dimensions": [
+    "音素准确度",
+    "重音节奏",
+    "连读弱读",
+    "可懂度"
+  ],
+  "review_item_types": [
+    "pronunciation",
+    "sentence",
+    "minimal_pair"
+  ],
+  "sample_requests": [
+    "我想练习 th 音和句子重音。"
+  ],
+  "output_labels": [
+    "日期/主题",
+    "今日练习任务",
+    "练习过程",
+    "口型提示",
+    "自我评分",
+    "问题记录",
+    "明日练习",
+    "连续打卡"
+  ]
+}

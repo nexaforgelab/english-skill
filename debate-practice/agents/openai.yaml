@@ -1,0 +1,3 @@
+display_name: "Debate Practice"
+short_description: "辩论练习，模拟正反双方辩论，帮助用户掌握论点陈述、反驳技巧和逻辑论证的英语表达"
+default_prompt: "请使用 debate-practice 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

@@ -1,0 +1,3 @@
+display_name: "Business English"
+short_description: "商务英语Agent，专注于职场英语技能训练，涵盖商务会议、邮件写作、职场沟通等，适合职场英语提升"
+default_prompt: "请使用 business-english 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

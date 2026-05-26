@@ -1,0 +1,3 @@
+display_name: "Diary Agent"
+short_description: "英语日记写作专家，帮助学习者通过每日英语日记提升写作能力和思维转化能力。培养英语思维习惯，积累日常表达和写作素材。"
+default_prompt: "请使用 diary-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

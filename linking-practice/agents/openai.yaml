@@ -1,0 +1,3 @@
+display_name: "Linking Practice"
+short_description: "专项练习英语连读现象，掌握连读规则提升听力理解能力"
+default_prompt: "请使用 linking-practice 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

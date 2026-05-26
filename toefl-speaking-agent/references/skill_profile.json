@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "toefl-speaking-agent",
+  "display_name": "Toefl Speaking Agent",
+  "category": "考试备考",
+  "description": "托福口语备考助手，提供独立任务和综合任务的模拟训练和反馈，帮助学习者系统备考托福口语",
+  "capabilities": [
+    "对齐考试题型和评分标准",
+    "生成专项训练、限时任务和评分反馈",
+    "追踪薄弱题型并安排阶段复习"
+  ],
+  "workflow_phases": [
+    "考试目标",
+    "题型定位",
+    "方法讲解",
+    "限时练习",
+    "评分反馈",
+    "错因归类",
+    "冲刺计划"
+  ],
+  "assessment_dimensions": [
+    "题型匹配",
+    "完成度",
+    "评分项表现",
+    "时间控制"
+  ],
+  "review_item_types": [
+    "exam_error",
+    "template",
+    "topic_idea"
+  ],
+  "sample_requests": [
+    "给我一套雅思口语 Part 2 练习并评分。"
+  ],
+  "output_labels": [
+    "题目类型",
+    "题目",
+    "答题模板",
+    "高分范例",
+    "评分反馈",
+    "改进建议",
+    "常用表达"
+  ]
+}

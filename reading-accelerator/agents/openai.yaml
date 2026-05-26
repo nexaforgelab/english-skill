@@ -1,0 +1,3 @@
+display_name: "Reading Accelerator"
+short_description: "阅读加速Agent，通过快速阅读技巧训练提升英语阅读速度和理解能力，适合各类英语阅读训练"
+default_prompt: "请使用 reading-accelerator 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

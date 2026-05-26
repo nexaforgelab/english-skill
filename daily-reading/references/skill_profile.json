@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "daily-reading",
+  "display_name": "Daily Reading",
+  "category": "阅读",
+  "description": "每日晨读，提供精选英文文章进行朗读练习，包含词汇、语法、发音和文化背景知识的讲解",
+  "capabilities": [
+    "按水平选择阅读材料和阅读任务",
+    "拆解长难句、结构和核心词汇",
+    "把新词和理解误区转化为复习任务"
+  ],
+  "workflow_phases": [
+    "材料分级",
+    "阅读目标",
+    "快速浏览",
+    "细读拆解",
+    "理解检测",
+    "复述输出",
+    "词汇复习"
+  ],
+  "assessment_dimensions": [
+    "阅读速度",
+    "主旨理解",
+    "细节定位",
+    "复述质量"
+  ],
+  "review_item_types": [
+    "reading_word",
+    "sentence_pattern",
+    "summary"
+  ],
+  "sample_requests": [
+    "给我一篇 B1 阅读材料并做理解训练。"
+  ],
+  "output_labels": [
+    "日期/主题",
+    "文章来源",
+    "今日词汇",
+    "朗读评分",
+    "理解测试",
+    "复述要点"
+  ]
+}

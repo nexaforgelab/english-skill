@@ -1,0 +1,3 @@
+display_name: "Parent Child English"
+short_description: "亲子英语，教授家长如何用英语与孩子互动，包含日常对话、儿歌、游戏等亲子英语场景"
+default_prompt: "请使用 parent-child-english 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

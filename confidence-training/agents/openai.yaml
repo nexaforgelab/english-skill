@@ -1,0 +1,3 @@
+display_name: "Confidence Training"
+short_description: "口语自信训练，通过心理建设、肢体语言、语音语调等综合训练，帮助用户克服英语表达恐惧"
+default_prompt: "请使用 confidence-training 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

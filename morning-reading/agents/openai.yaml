@@ -1,0 +1,3 @@
+display_name: "Morning Reading"
+short_description: "英语晨读Agent，通过每日晨读提升英语语感和口语表达能力，适合早晨学习场景"
+default_prompt: "请使用 morning-reading 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

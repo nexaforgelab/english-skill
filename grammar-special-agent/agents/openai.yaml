@@ -1,0 +1,3 @@
+display_name: "Grammar Special Agent"
+short_description: "英语语法专项训练助手，针对常见语法难点进行系统讲解和练习，适合需要系统提升语法能力的英语学习者"
+default_prompt: "请使用 grammar-special-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

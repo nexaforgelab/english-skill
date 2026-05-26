@@ -1,0 +1,3 @@
+display_name: "Topic Vocabulary"
+short_description: "围绕特定主题系统学习词汇，通过主题词云和场景对话扩充词汇量"
+default_prompt: "请使用 topic-vocabulary 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

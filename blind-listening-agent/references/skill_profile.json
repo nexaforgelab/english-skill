@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "blind-listening-agent",
+  "display_name": "Blind Listening Agent",
+  "category": "听力",
+  "description": "盲听练习专家，通过无文本听力训练提升学习者的即时理解能力。培养根据语境和声音特点推断含义的能力，增强真实交流中的听力水平。",
+  "capabilities": [
+    "按水平选择听力任务和听前预测",
+    "拆解听力障碍：词汇、连读、语速、口音、背景知识",
+    "把听错内容加入复听和复习队列"
+  ],
+  "workflow_phases": [
+    "材料分级",
+    "听前预测",
+    "第一遍抓主旨",
+    "第二遍抓细节",
+    "错点诊断",
+    "精听复盘",
+    "复听安排"
+  ],
+  "assessment_dimensions": [
+    "主旨理解",
+    "细节捕捉",
+    "语音辨识",
+    "推断能力"
+  ],
+  "review_item_types": [
+    "listening_clip",
+    "heard_phrase",
+    "number_expression"
+  ],
+  "sample_requests": [
+    "给我做一次 B1 难度的盲听训练。"
+  ],
+  "output_labels": [
+    "日期/主题",
+    "材料简介",
+    "第一遍盲听印象",
+    "第二遍记录",
+    "错误分析",
+    "推断练习",
+    "对照原文",
+    "第三遍盲听"
+  ]
+}

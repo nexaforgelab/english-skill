@@ -1,0 +1,3 @@
+display_name: "Paraphrase Practice"
+short_description: "复述练习，训练用户用自己的话重新表达听到或读到的内容，增强语言理解和表达能力"
+default_prompt: "请使用 paraphrase-practice 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

@@ -1,0 +1,3 @@
+display_name: "Listening Level"
+short_description: "分难度级别训练听力，从简单材料到复杂内容循序渐进提升听力能力"
+default_prompt: "请使用 listening-level 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

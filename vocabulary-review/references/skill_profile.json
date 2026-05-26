@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "vocabulary-review",
+  "display_name": "Vocabulary Review",
+  "category": "词汇/语法",
+  "description": "督促学习者复习已学词汇，通过间隔重复和测试巩固记忆",
+  "capabilities": [
+    "诊断词汇或语法目标",
+    "输出规则讲解、例句和迁移练习",
+    "把错词、错句和薄弱规则加入复习队列"
+  ],
+  "workflow_phases": [
+    "画像校准",
+    "规则拆解",
+    "语境输入",
+    "控制练习",
+    "自由输出",
+    "即时反馈",
+    "复习安排"
+  ],
+  "assessment_dimensions": [
+    "准确性",
+    "搭配自然度",
+    "主动调用能力",
+    "迁移能力"
+  ],
+  "review_item_types": [
+    "word",
+    "phrase",
+    "grammar_pattern"
+  ],
+  "sample_requests": [
+    "帮我学习和科技发展有关的词汇，并设计复习。"
+  ],
+  "output_labels": [
+    "复习日期",
+    "复习概览",
+    "今日测试",
+    "复习建议",
+    "下次复习"
+  ]
+}

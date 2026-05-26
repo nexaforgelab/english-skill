@@ -1,0 +1,3 @@
+display_name: "Listening Analysis"
+short_description: "深度分析听力困难原因，诊断词汇、语法、语速和口音等听力障碍"
+default_prompt: "请使用 listening-analysis 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

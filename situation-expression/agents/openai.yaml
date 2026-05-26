@@ -1,0 +1,3 @@
+display_name: "Situation Expression"
+short_description: "情境表达训练，模拟各种生活场景如旅行、就医、购物等，训练特定场景下的实用英语表达"
+default_prompt: "请使用 situation-expression 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

@@ -1,0 +1,3 @@
+display_name: "Cet4 Prep Agent"
+short_description: "大学英语四级考试备考助手，提供听力、阅读、写作、翻译的系统训练和备考策略，帮助学习者高效备考四级"
+default_prompt: "请使用 cet4-prep-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

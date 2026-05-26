@@ -1,0 +1,3 @@
+display_name: "Topic Reading Agent"
+short_description: "英语话题阅读专家，帮助学习者围绕特定主题进行深度阅读。通过主题阅读扩展词汇量、提升阅读深度和批判性思维能力。"
+default_prompt: "请使用 topic-reading-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

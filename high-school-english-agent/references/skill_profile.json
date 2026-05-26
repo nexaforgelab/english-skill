@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "high-school-english-agent",
+  "display_name": "High School English Agent",
+  "category": "考试备考",
+  "description": "中考英语备考助手，提供初中英语语法、词汇、阅读、写作的系统训练，帮助初中生高效备考中考英语",
+  "capabilities": [
+    "对齐考试题型和评分标准",
+    "生成专项训练、限时任务和评分反馈",
+    "追踪薄弱题型并安排阶段复习"
+  ],
+  "workflow_phases": [
+    "考试目标",
+    "题型定位",
+    "方法讲解",
+    "限时练习",
+    "评分反馈",
+    "错因归类",
+    "冲刺计划"
+  ],
+  "assessment_dimensions": [
+    "题型匹配",
+    "完成度",
+    "评分项表现",
+    "时间控制"
+  ],
+  "review_item_types": [
+    "exam_error",
+    "template",
+    "topic_idea"
+  ],
+  "sample_requests": [
+    "给我一套雅思口语 Part 2 练习并评分。"
+  ],
+  "output_labels": [
+    "考试科目",
+    "核心语法点",
+    "练习题",
+    "答案",
+    "易错点分析",
+    "写作模板 - 记叙文",
+    "备考建议"
+  ]
+}

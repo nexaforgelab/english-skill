@@ -1,0 +1,3 @@
+display_name: "Oral Simplification"
+short_description: "训练口语简化表达，用简单词汇和句型实现复杂交流意图"
+default_prompt: "请使用 oral-simplification 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

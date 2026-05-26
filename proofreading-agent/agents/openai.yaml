@@ -1,0 +1,3 @@
+display_name: "Proofreading Agent"
+short_description: "短文改错专家，帮助学习者识别和修正英语写作中的错误。通过实例讲解语法、拼写、标点等常见错误，提升写作准确性。"
+default_prompt: "请使用 proofreading-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

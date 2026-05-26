@@ -1,0 +1,3 @@
+display_name: "Movie Dialogue"
+short_description: "电影台词Agent，通过经典电影对白学习英语表达和文化内涵，适合看电影学英语场景"
+default_prompt: "请使用 movie-dialogue 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

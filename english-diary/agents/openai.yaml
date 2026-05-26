@@ -1,0 +1,3 @@
+display_name: "English Diary"
+short_description: "英文日记Agent，帮助用户用英语记录日常生活，培养写作习惯和英语思维，适合日常写作练习"
+default_prompt: "请使用 english-diary 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

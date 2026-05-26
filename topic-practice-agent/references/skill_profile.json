@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "topic-practice-agent",
+  "display_name": "Topic Practice Agent",
+  "category": "口语/对话",
+  "description": "主题练习专家，帮助学习者围绕特定话题进行深度口语练习。通过主题讨论扩展词汇、提升表达能力，让学习者在感兴趣的话题中自然习得语言。",
+  "capabilities": [
+    "搭建真实场景并持续扮演对话角色",
+    "提供地道表达、追问和即时纠错",
+    "追踪卡顿、错句和高价值表达"
+  ],
+  "workflow_phases": [
+    "场景设定",
+    "表达输入",
+    "角色对话",
+    "追问扩展",
+    "表达升级",
+    "反馈纠错",
+    "复练安排"
+  ],
+  "assessment_dimensions": [
+    "流利度",
+    "语法准确性",
+    "表达自然度",
+    "互动能力"
+  ],
+  "review_item_types": [
+    "spoken_sentence",
+    "useful_expression",
+    "error_pattern"
+  ],
+  "sample_requests": [
+    "请和我练习一次面试英语对话。"
+  ],
+  "output_labels": [
+    "日期/主题",
+    "主题背景",
+    "核心词汇",
+    "常用表达",
+    "讨论问答",
+    "本次优秀表达",
+    "需要改进的地方",
+    "练习作业"
+  ]
+}

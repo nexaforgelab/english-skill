@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "job-hunting-full-agent",
+  "display_name": "Job Hunting Full Agent",
+  "category": "商务/生活/文化",
+  "description": "英语求职全流程助手，帮助学习者掌握从简历到面试的全流程英语表达，包括职位申请、面试准备、薪资谈判等",
+  "capabilities": [
+    "还原真实应用场景和语气边界",
+    "给出地道表达、文化说明和任务演练",
+    "记录可迁移表达并安排复用练习"
+  ],
+  "workflow_phases": [
+    "场景确认",
+    "语气选择",
+    "表达输入",
+    "示范对话",
+    "文化提示",
+    "迁移任务",
+    "复用安排"
+  ],
+  "assessment_dimensions": [
+    "场景适配",
+    "语气准确",
+    "表达地道",
+    "任务完成"
+  ],
+  "review_item_types": [
+    "scenario_expression",
+    "culture_note",
+    "dialogue_line"
+  ],
+  "sample_requests": [
+    "教我写一封商务会议跟进邮件。"
+  ],
+  "output_labels": [
+    "目标职位",
+    "JD关键词提取",
+    "简历优化",
+    "Cover Letter模板",
+    "行为面试题",
+    "薪资谈判表达",
+    "面试跟进邮件"
+  ]
+}

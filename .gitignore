@@ -1,0 +1,28 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local runtime data
+english_agent.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated reports and local source notes
+test_report*.json
+test_report*.md
+E2E_FUNCTIONAL_TEST_REPORT_CURRENT.md
+SKILL_TEST_REPORT_COMPLETE.md
+SKILL_RESOURCE_ENHANCEMENT_REPORT.md
+skill_resource_*.json
+skill生成要求.rtf
+
+# Virtual environments and editor files
+.venv/
+venv/
+env/
+.idea/
+.vscode/

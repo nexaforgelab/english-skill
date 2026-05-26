@@ -1,0 +1,3 @@
+display_name: "Study Abroad Life Agent"
+short_description: "留学生活英语助手，帮助准备留学或已在海外留学的学习者掌握日常生活、学业、社交等场景的英语表达"
+default_prompt: "请使用 study-abroad-life-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "reading-vocabulary-review",
+  "display_name": "Reading Vocabulary Review",
+  "category": "阅读",
+  "description": "阅读词汇复习专家，帮助学习者通过阅读材料巩固词汇记忆。将阅读中遇到的新词进行系统性复习，提升词汇从被动认读到主动使用的转化能力。",
+  "capabilities": [
+    "按水平选择阅读材料和阅读任务",
+    "拆解长难句、结构和核心词汇",
+    "把新词和理解误区转化为复习任务"
+  ],
+  "workflow_phases": [
+    "材料分级",
+    "阅读目标",
+    "快速浏览",
+    "细读拆解",
+    "理解检测",
+    "复述输出",
+    "词汇复习"
+  ],
+  "assessment_dimensions": [
+    "阅读速度",
+    "主旨理解",
+    "细节定位",
+    "复述质量"
+  ],
+  "review_item_types": [
+    "reading_word",
+    "sentence_pattern",
+    "summary"
+  ],
+  "sample_requests": [
+    "给我一篇 B1 阅读材料并做理解训练。"
+  ],
+  "output_labels": [
+    "日期/主题",
+    "词汇分类统计",
+    "重点词汇解析",
+    "转化练习",
+    "今日复习成果",
+    "下次复习计划",
+    "复习提醒",
+    "鼓励语"
+  ]
+}

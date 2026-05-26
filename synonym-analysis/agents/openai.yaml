@@ -1,0 +1,3 @@
+display_name: "Synonym Analysis"
+short_description: "同义词辨析Agent，深度辨析英语近义词的细微差别，帮助用户精准用词，适合写作和口语提升"
+default_prompt: "请使用 synonym-analysis 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

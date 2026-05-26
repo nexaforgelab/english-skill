@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "word-hunter",
+  "display_name": "Word Hunter",
+  "category": "词汇/语法",
+  "description": "单词猎人Agent，通过词根词缀记忆法和语境学习帮助用户高效扩充词汇量，适合系统学习单词",
+  "capabilities": [
+    "诊断词汇或语法目标",
+    "输出规则讲解、例句和迁移练习",
+    "把错词、错句和薄弱规则加入复习队列"
+  ],
+  "workflow_phases": [
+    "画像校准",
+    "规则拆解",
+    "语境输入",
+    "控制练习",
+    "自由输出",
+    "即时反馈",
+    "复习安排"
+  ],
+  "assessment_dimensions": [
+    "准确性",
+    "搭配自然度",
+    "主动调用能力",
+    "迁移能力"
+  ],
+  "review_item_types": [
+    "word",
+    "phrase",
+    "grammar_pattern"
+  ],
+  "sample_requests": [
+    "帮我学习和科技发展有关的词汇，并设计复习。"
+  ],
+  "output_labels": [
+    "学习日期",
+    "今日目标词汇",
+    "词汇详解",
+    "记忆技巧分享",
+    "练习题目",
+    "词汇网络",
+    "复习计划",
+    "学习进度"
+  ]
+}

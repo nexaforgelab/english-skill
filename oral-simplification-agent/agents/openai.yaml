@@ -1,0 +1,3 @@
+display_name: "Oral Simplification Agent"
+short_description: "口语简化技能，帮助学习者将复杂表达转化为简单、地道的英语。适合提升口语流利度和表达效率，增强日常交流能力。"
+default_prompt: "请使用 oral-simplification-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

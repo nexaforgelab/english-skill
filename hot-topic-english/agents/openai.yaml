@@ -1,0 +1,3 @@
+display_name: "Hot Topic English"
+short_description: "热点英语，追踪当前热门话题（科技、社会、文化等），学习相关英语表达和词汇"
+default_prompt: "请使用 hot-topic-english 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

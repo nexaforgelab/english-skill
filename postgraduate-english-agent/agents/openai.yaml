@@ -1,0 +1,3 @@
+display_name: "Postgraduate English Agent"
+short_description: "考研英语备考助手，提供完形、阅读、新题型、翻译、写作的系统训练，帮助学习者高效备考研究生入学英语考试"
+default_prompt: "请使用 postgraduate-english-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

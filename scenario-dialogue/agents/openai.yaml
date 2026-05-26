@@ -1,0 +1,3 @@
+display_name: "Scenario Dialogue"
+short_description: "情景对话Agent，通过模拟真实生活场景帮助用户提升英语口语实战能力，适合口语练习"
+default_prompt: "请使用 scenario-dialogue 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

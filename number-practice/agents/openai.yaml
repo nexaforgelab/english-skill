@@ -1,0 +1,3 @@
+display_name: "Number Practice"
+short_description: "专项训练数字听力和表达，包括基数、序数、时间、价格等各类数字形式"
+default_prompt: "请使用 number-practice 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

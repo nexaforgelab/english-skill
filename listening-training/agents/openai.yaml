@@ -1,0 +1,3 @@
+display_name: "Listening Training"
+short_description: "听力特训Agent，通过精听和泛听结合提升英语听力理解能力，适合听力基础训练和进阶"
+default_prompt: "请使用 listening-training 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

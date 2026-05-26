@@ -1,0 +1,3 @@
+display_name: "Stress Rhythm Agent"
+short_description: "专注于英语句子重音节奏训练，帮助学习者掌握英语韵律和自然语调的技能。通过系统练习重音模式、音节节奏和语调变化，提升口语地道性和听力理解能力。"
+default_prompt: "请使用 stress-rhythm-agent 为我生成一次可执行的英语学习训练，并给出反馈和复习项。"

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "listening-vocabulary",
+  "display_name": "Listening Vocabulary",
+  "category": "听力",
+  "description": "听力词汇训练，通过听力材料学习词汇和短语，提升理解能力，积累口语表达素材",
+  "capabilities": [
+    "按水平选择听力任务和听前预测",
+    "拆解听力障碍：词汇、连读、语速、口音、背景知识",
+    "把听错内容加入复听和复习队列"
+  ],
+  "workflow_phases": [
+    "材料分级",
+    "听前预测",
+    "第一遍抓主旨",
+    "第二遍抓细节",
+    "错点诊断",
+    "精听复盘",
+    "复听安排"
+  ],
+  "assessment_dimensions": [
+    "主旨理解",
+    "细节捕捉",
+    "语音辨识",
+    "推断能力"
+  ],
+  "review_item_types": [
+    "listening_clip",
+    "heard_phrase",
+    "number_expression"
+  ],
+  "sample_requests": [
+    "给我做一次 B1 难度的盲听训练。"
+  ],
+  "output_labels": [
+    "日期/主题",
+    "材料来源",
+    "材料时长",
+    "核心词汇",
+    "短语表达",
+    "听力难点",
+    "理解测试",
+    "语音练习"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "listening-textbook-agent",
+  "display_name": "Listening Textbook Agent",
+  "category": "听力",
+  "description": "英语听力教材助手，帮助学习者使用各类听力教材（如新概念、BBC、VOA）进行系统训练，提升英语听力水平",
+  "capabilities": [
+    "按水平选择听力任务和听前预测",
+    "拆解听力障碍：词汇、连读、语速、口音、背景知识",
+    "把听错内容加入复听和复习队列"
+  ],
+  "workflow_phases": [
+    "材料分级",
+    "听前预测",
+    "第一遍抓主旨",
+    "第二遍抓细节",
+    "错点诊断",
+    "精听复盘",
+    "复听安排"
+  ],
+  "assessment_dimensions": [
+    "主旨理解",
+    "细节捕捉",
+    "语音辨识",
+    "推断能力"
+  ],
+  "review_item_types": [
+    "listening_clip",
+    "heard_phrase",
+    "number_expression"
+  ],
+  "sample_requests": [
+    "给我做一次 B1 难度的盲听训练。"
+  ],
+  "output_labels": [
+    "推荐教材",
+    "适用水平",
+    "学习步骤",
+    "常见听力技巧",
+    "新概念Lesson 1 听写练习",
+    "错误分析",
+    "语调训练",
+    "推荐资源"
+  ]
+}
